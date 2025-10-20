@@ -15,20 +15,20 @@ img {
 /**** fonte ****/
 @font-face {
   font-family: "cheerful";
-  src: url("../fonte/cheerful.otf") format("opentype");
+  src: url("fonte/cheerful.otf") format("opentype");
   font-weight: normal;
   font-style: normal;
 }
 
 @font-face {
   font-family: "stix";
-  src: url("../fonte/STIXTwoText-VariableFont_wght.ttf") format("truetype");
+  src: url("fonte/STIXTwoText-VariableFont_wght.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
 @font-face {
   font-family: "josefine";
-  src: url("../fonte/JosefinSans-VariableFont_wght.ttf") format("truetype");
+  src: url("fonte/JosefinSans-VariableFont_wght.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
